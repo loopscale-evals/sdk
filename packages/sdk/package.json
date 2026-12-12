@@ -528,7 +528,7 @@
     "@opentelemetry/exporter-trace-otlp-http": "^0.223.2",
     "@opentelemetry/resources": "^2.12.1",
     "@opentelemetry/sdk-logs": "^0.223.2",
-    "@opentelemetry/sdk-metrics": "^2.12.1",
+    "@opentelemetry/sdk-metrics": "^3.1.2",
     "@opentelemetry/sdk-trace-base": "^2.12.1",
     "@theokit/sdk-budget": "workspace:*",
     "@types/better-sqlite3": "^7.6.13",
